@@ -1,2 +1,5 @@
 CPP CPlusPlus 4
 MATH Math 2
+ENG English 3
+PHY Physics 3
+DB Databases 2.5

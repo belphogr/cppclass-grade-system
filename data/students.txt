@@ -1,1 +1,12 @@
 student01 S001 Lin Female 2026 C01 lin@example.test
+student02 S002 Chen Male 2026 C01 chen@example.test
+student03 S003 Zhou Female 2026 C01 zhou@example.test
+student04 S004 Xu Male 2026 C01 xu@example.test
+student05 S005 Sun Female 2026 C02 sun@example.test
+student06 S006 Wu Male 2026 C02 wu@example.test
+student07 S007 Zheng Female 2026 C02 zheng@example.test
+student08 S008 Hu Male 2026 C02 hu@example.test
+student09 S009 Gao Female 2026 C03 gao@example.test
+student10 S010 Luo Male 2026 C03 luo@example.test
+student11 S011 Qian Female 2026 C03 qian@example.test
+student12 S012 He Male 2026 C03 he@example.test

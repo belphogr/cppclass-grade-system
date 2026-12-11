@@ -1,0 +1,2 @@
+demo_student 123456 student
+demo_teacher 123456 teacher
