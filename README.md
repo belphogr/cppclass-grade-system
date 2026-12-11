@@ -1,6 +1,12 @@
 # student-grade-manager
 C++课程两人小组项目：学生成绩管理系统
 
+## Windows 双击运行
+
+拉取仓库后，在项目根目录双击 [run-console.cmd](run-console.cmd) 或 [run-qt.cmd](run-qt.cmd)。脚本会编译对应版本并启动，两个版本都使用本项目的 `data/`。
+
+两版需要 CMake、MinGW g++，以及 Ninja 或 MinGW 自带的 `mingw32-make`。Qt 版另需 Qt 6 的 MinGW 64 位桌面套件（含 Widgets）。脚本会查找 PATH 和常见的 Qt 安装目录。Qt 安装在其他位置时，可以把 `Qt6_ROOT` 设为对应的 `mingw_64` 套件目录。编译器装在其他位置时，可以把 `GRADE_MINGW_BIN` 设为包含 `g++.exe` 的目录。
+
 ## 演示账号
 
 控制台版和 Qt 版共用根目录的 [`data/`](data/)。以下为虚构演示数据，初始密码均为 `123456`。
